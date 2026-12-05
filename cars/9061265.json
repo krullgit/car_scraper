@@ -18,10 +18,10 @@
     "fuel": 5,
     "power": 150,
     "body": 9,
-    "price": "27796.00",
+    "price": "27497.00",
     "transmission": 2,
     "numowners": 1,
-    "customerprice": "27796.00",
+    "customerprice": "27497.00",
     "listprice": "51740.00",
     "monthlypayment": "359.00",
     "financing": {
@@ -270,8 +270,12 @@
     "battery_certificates": []
   },
   "first_seen": "2026-08-22T08:17:35+01:00",
-  "last_seen": "2026-11-21T22:36:43+01:00",
+  "last_seen": "2026-12-05T08:33:26+01:00",
   "price_history": [
+    {
+      "recorded_at": "2026-12-05T08:33:26+01:00",
+      "price_eur": 27796
+    },
     {
       "recorded_at": "2026-11-20T23:20:35+01:00",
       "price_eur": 27985

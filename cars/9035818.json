@@ -18,12 +18,12 @@
     "fuel": 5,
     "power": 220,
     "body": 6,
-    "price": "35440.00",
+    "price": "34850.00",
     "transmission": 2,
     "numowners": 1,
-    "customerprice": "35440.00",
+    "customerprice": "34850.00",
     "listprice": "63670.00",
-    "monthlypayment": "399.00",
+    "monthlypayment": "389.00",
     "financing": {
       "term": 48
     },
@@ -179,8 +179,12 @@
     "battery_certificates": []
   },
   "first_seen": "2026-08-22T08:17:35+01:00",
-  "last_seen": "2026-11-21T22:36:43+01:00",
+  "last_seen": "2026-12-05T08:33:26+01:00",
   "price_history": [
+    {
+      "recorded_at": "2026-12-05T08:33:26+01:00",
+      "price_eur": 35440
+    },
     {
       "recorded_at": "2026-11-20T20:37:50+01:00",
       "price_eur": 36190

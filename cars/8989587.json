@@ -18,21 +18,21 @@
     "fuel": 5,
     "power": 195,
     "body": 9,
-    "price": "31990.00",
+    "price": "31690.00",
     "transmission": 2,
     "numowners": 1,
-    "customerprice": "31990.00",
+    "customerprice": "31690.00",
     "listprice": "61429.13",
-    "monthlypayment": "269.00",
+    "monthlypayment": "249.00",
     "financing": {
       "term": 36
     },
     "leasingbusiness": {
-      "monthlypayment": "473.11",
+      "monthlypayment": "466.39",
       "term": 48
     },
     "leasingprivate": {
-      "monthlypayment": "563.00",
+      "monthlypayment": "555.00",
       "term": 48
     },
     "emissionco2": 0,
@@ -207,8 +207,12 @@
     "battery_certificates": []
   },
   "first_seen": "2026-08-22T08:17:35+01:00",
-  "last_seen": "2026-11-21T22:36:43+01:00",
+  "last_seen": "2026-12-05T08:33:26+01:00",
   "price_history": [
+    {
+      "recorded_at": "2026-12-05T08:33:26+01:00",
+      "price_eur": 31990
+    },
     {
       "recorded_at": "2026-11-21T11:04:22+01:00",
       "price_eur": 31990

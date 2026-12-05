@@ -18,12 +18,12 @@
     "fuel": 5,
     "power": 128,
     "body": 9,
-    "price": "30850.00",
+    "price": "30450.00",
     "transmission": 2,
     "numowners": 1,
-    "customerprice": "30850.00",
+    "customerprice": "30450.00",
     "listprice": "53080.44",
-    "monthlypayment": "492.95",
+    "monthlypayment": "480.84",
     "financing": {
       "term": 36
     },
@@ -57,7 +57,7 @@
       "required": 0,
       "istaxexempt": null
     },
-    "numimages": 22,
+    "numimages": 20,
     "images": [
       {
         "xs": "https://cdn.ars-mia.de/v0/vehicles/0000088951540320024001.jpg",
@@ -198,20 +198,6 @@
         "m": "https://cdn.ars-mia.de/v0/vehicles/0000088951540800060020.jpg",
         "l": "https://cdn.ars-mia.de/v0/vehicles/0000088951541200090020.jpg",
         "xl": "https://cdn.ars-mia.de/v0/vehicles/0000088951541600120020.jpg"
-      },
-      {
-        "xs": "https://cdn.ars-mia.de/v0/vehicles/0000088951540320024021.jpg",
-        "s": "https://cdn.ars-mia.de/v0/vehicles/0000088951540480036021.jpg",
-        "m": "https://cdn.ars-mia.de/v0/vehicles/0000088951540800060021.jpg",
-        "l": "https://cdn.ars-mia.de/v0/vehicles/0000088951541200090021.jpg",
-        "xl": "https://cdn.ars-mia.de/v0/vehicles/0000088951541600120021.jpg"
-      },
-      {
-        "xs": "https://cdn.ars-mia.de/v0/vehicles/0000088951540320024022.jpg",
-        "s": "https://cdn.ars-mia.de/v0/vehicles/0000088951540480036022.jpg",
-        "m": "https://cdn.ars-mia.de/v0/vehicles/0000088951540800060022.jpg",
-        "l": "https://cdn.ars-mia.de/v0/vehicles/0000088951541200090022.jpg",
-        "xl": "https://cdn.ars-mia.de/v0/vehicles/0000088951541600120022.jpg"
       }
     ],
     "tyrelabels": [],
@@ -221,8 +207,12 @@
     "battery_certificates": []
   },
   "first_seen": "2026-08-22T08:17:35+01:00",
-  "last_seen": "2026-11-21T22:36:43+01:00",
+  "last_seen": "2026-12-05T08:33:26+01:00",
   "price_history": [
+    {
+      "recorded_at": "2026-12-05T08:33:26+01:00",
+      "price_eur": 30850
+    },
     {
       "recorded_at": "2026-11-20T20:37:50+01:00",
       "price_eur": 31450
