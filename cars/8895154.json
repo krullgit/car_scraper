@@ -23,6 +23,7 @@
     "numowners": 1,
     "customerprice": "30450.00",
     "listprice": "53080.44",
+    "listpricestrikethrough": 0,
     "monthlypayment": "479.41",
     "financing": {
       "term": 36
@@ -221,7 +222,7 @@
     "battery_certificates": []
   },
   "first_seen": "2026-08-22T08:17:35+01:00",
-  "last_seen": "2026-12-10T21:37:55+01:00",
+  "last_seen": "2026-12-10T22:08:04+01:00",
   "price_history": [
     {
       "recorded_at": "2026-12-10T08:33:10+01:00",
