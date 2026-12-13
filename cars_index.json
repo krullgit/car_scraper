@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T23:58:55+01:00",
+  "generated_at": "2026-12-13T09:22:55+01:00",
   "source": "volkswagen-automobile-berlin",
-  "vehicle_count": 275,
+  "vehicle_count": 270,
   "vehicles": [
     {
       "id": "9346729",
@@ -47,24 +47,6 @@
       "km": 38210,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/9430089.json"
-    },
-    {
-      "id": "9159856",
-      "model": "Audi Q4 e-tron",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9159856",
-      "price": 23847,
-      "km": 70887,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9159856.json"
-    },
-    {
-      "id": "9433579",
-      "model": "VW ID.4",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9433579",
-      "price": 23980,
-      "km": 100753,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9433579.json"
     },
     {
       "id": "9384164",
@@ -310,6 +292,15 @@
       "detail_file": "cars/9420571.json"
     },
     {
+      "id": "9399684",
+      "model": "Audi Q4 e-tron",
+      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9399684",
+      "price": 28490,
+      "km": 63343,
+      "source": "volkswagen-automobile-berlin",
+      "detail_file": "cars/9399684.json"
+    },
+    {
       "id": "9459561",
       "model": "VW ID.5",
       "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9459561",
@@ -353,15 +344,6 @@
       "km": 26277,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/9472302.json"
-    },
-    {
-      "id": "9422908",
-      "model": "Skoda Enyaq",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9422908",
-      "price": 28950,
-      "km": 52800,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9422908.json"
     },
     {
       "id": "9442282",
@@ -427,15 +409,6 @@
       "detail_file": "cars/9278138.json"
     },
     {
-      "id": "9399684",
-      "model": "Audi Q4 e-tron",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9399684",
-      "price": 28990,
-      "km": 63343,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9399684.json"
-    },
-    {
       "id": "9402039",
       "model": "Audi Q4 e-tron",
       "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9402039",
@@ -488,15 +461,6 @@
       "km": 32471,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/9367885.json"
-    },
-    {
-      "id": "9469192",
-      "model": "Audi Q4 e-tron",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9469192",
-      "price": 29450,
-      "km": 19392,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9469192.json"
     },
     {
       "id": "9245541",
@@ -931,6 +895,15 @@
       "detail_file": "cars/9420085.json"
     },
     {
+      "id": "9452369",
+      "model": "VW ID.4",
+      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9452369",
+      "price": 31380,
+      "km": 60396,
+      "source": "volkswagen-automobile-berlin",
+      "detail_file": "cars/9452369.json"
+    },
+    {
       "id": "8989587",
       "model": "Audi Q4 e-tron",
       "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/8989587",
@@ -1003,13 +976,13 @@
       "detail_file": "cars/9493126.json"
     },
     {
-      "id": "9452369",
-      "model": "VW ID.4",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9452369",
+      "id": "9432817",
+      "model": "Audi Q4 Sportback e-tron",
+      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9432817",
       "price": 31690,
-      "km": 60396,
+      "km": 58619,
       "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9452369.json"
+      "detail_file": "cars/9432817.json"
     },
     {
       "id": "9142293",
@@ -1084,11 +1057,20 @@
       "detail_file": "cars/9274838.json"
     },
     {
+      "id": "9452371",
+      "model": "VW ID.4",
+      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9452371",
+      "price": 31980,
+      "km": 73873,
+      "source": "volkswagen-automobile-berlin",
+      "detail_file": "cars/9452371.json"
+    },
+    {
       "id": "9492232",
       "model": "VW ID.4",
       "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9492232",
       "price": 31980,
-      "km": 65683,
+      "km": 65685,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/9492232.json"
     },
@@ -1118,15 +1100,6 @@
       "km": 42253,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/9428260.json"
-    },
-    {
-      "id": "9432817",
-      "model": "Audi Q4 Sportback e-tron",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9432817",
-      "price": 31990,
-      "km": 58619,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9432817.json"
     },
     {
       "id": "9465998",
@@ -1226,15 +1199,6 @@
       "km": 37497,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/9402360.json"
-    },
-    {
-      "id": "9452371",
-      "model": "VW ID.4",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9452371",
-      "price": 32490,
-      "km": 73873,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9452371.json"
     },
     {
       "id": "9499319",
@@ -1408,6 +1372,15 @@
       "detail_file": "cars/9241657.json"
     },
     {
+      "id": "9465661",
+      "model": "Audi Q4 e-tron",
+      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9465661",
+      "price": 33690,
+      "km": 71985,
+      "source": "volkswagen-automobile-berlin",
+      "detail_file": "cars/9465661.json"
+    },
+    {
       "id": "9480778",
       "model": "Audi Q4 e-tron",
       "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9480778",
@@ -1514,15 +1487,6 @@
       "km": 43891,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/9438831.json"
-    },
-    {
-      "id": "9465661",
-      "model": "Audi Q4 e-tron",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9465661",
-      "price": 33990,
-      "km": 71985,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9465661.json"
     },
     {
       "id": "9430255",
@@ -2020,6 +1984,15 @@
       "detail_file": "cars/9142940.json"
     },
     {
+      "id": "9420087",
+      "model": "Audi Q4 e-tron",
+      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9420087",
+      "price": 37490,
+      "km": 23798,
+      "source": "volkswagen-automobile-berlin",
+      "detail_file": "cars/9420087.json"
+    },
+    {
       "id": "9470068",
       "model": "Skoda Enyaq",
       "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9470068",
@@ -2065,24 +2038,6 @@
       "detail_file": "cars/9486198.json"
     },
     {
-      "id": "9093969",
-      "model": "VW ID.4",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9093969",
-      "price": 37920,
-      "km": 5149,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9093969.json"
-    },
-    {
-      "id": "9420087",
-      "model": "Audi Q4 e-tron",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9420087",
-      "price": 37990,
-      "km": 23798,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9420087.json"
-    },
-    {
       "id": "9470158",
       "model": "Audi Q4 Sportback e-tron",
       "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9470158",
@@ -2101,6 +2056,15 @@
       "detail_file": "cars/9353081.json"
     },
     {
+      "id": "9451995",
+      "model": "Audi Q4 e-tron",
+      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9451995",
+      "price": 38390,
+      "km": 57372,
+      "source": "volkswagen-automobile-berlin",
+      "detail_file": "cars/9451995.json"
+    },
+    {
       "id": "9094002",
       "model": "VW ID.4",
       "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9094002",
@@ -2108,6 +2072,15 @@
       "km": 8027,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/9094002.json"
+    },
+    {
+      "id": "9185771",
+      "model": "VW ID.4",
+      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9185771",
+      "price": 38430,
+      "km": 7661,
+      "source": "volkswagen-automobile-berlin",
+      "detail_file": "cars/9185771.json"
     },
     {
       "id": "9446011",
@@ -2126,15 +2099,6 @@
       "km": 7404,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/8968500.json"
-    },
-    {
-      "id": "9451995",
-      "model": "Audi Q4 e-tron",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9451995",
-      "price": 38490,
-      "km": 57372,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9451995.json"
     },
     {
       "id": "9384143",
@@ -2216,15 +2180,6 @@
       "km": 35310,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/9281005.json"
-    },
-    {
-      "id": "9185771",
-      "model": "VW ID.4",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9185771",
-      "price": 38930,
-      "km": 7661,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9185771.json"
     },
     {
       "id": "9241715",
