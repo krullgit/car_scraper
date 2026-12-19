@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T23:43:48+01:00",
+  "generated_at": "2026-12-20T00:13:58+01:00",
   "source": "volkswagen-automobile-berlin",
-  "vehicle_count": 277,
+  "vehicle_count": 275,
   "vehicles": [
     {
       "id": "9346729",
@@ -1228,15 +1228,6 @@
       "detail_file": "cars/9180611.json"
     },
     {
-      "id": "9483964",
-      "model": "Audi Q4 e-tron",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9483964",
-      "price": 32430,
-      "km": 66606,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9483964.json"
-    },
-    {
       "id": "9512114",
       "model": "Skoda Enyaq",
       "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9512114",
@@ -1478,15 +1469,6 @@
       "km": 39456,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/9260501.json"
-    },
-    {
-      "id": "9435842",
-      "model": "Audi Q4 Sportback e-tron",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9435842",
-      "price": 33870,
-      "km": 23475,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9435842.json"
     },
     {
       "id": "9356686",
