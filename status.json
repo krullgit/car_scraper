@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-26T22:25:47+01:00",
-  "last_attempt_at": "2026-12-26T21:25:47+00:00",
+  "generated_at": "2026-12-26T22:55:54+01:00",
+  "last_attempt_at": "2026-12-26T21:55:53+00:00",
   "vehicle_count": 279,
-  "last_successful_scrape": "2026-12-26T21:25:47+00:00",
+  "last_successful_scrape": "2026-12-26T21:55:53+00:00",
   "age_minutes": 0
 }
