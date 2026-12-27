@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:43:29+01:00",
+  "generated_at": "2026-12-28T00:13:39+01:00",
   "source": "volkswagen-automobile-berlin",
   "vehicle_count": 279,
   "vehicles": [
@@ -85,6 +85,15 @@
       "detail_file": "cars/9420710.json"
     },
     {
+      "id": "9161263",
+      "model": "VW ID.5",
+      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9161263",
+      "price": 25409,
+      "km": 84925,
+      "source": "volkswagen-automobile-berlin",
+      "detail_file": "cars/9161263.json"
+    },
+    {
       "id": "9430897",
       "model": "VW ID.4",
       "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9430897",
@@ -119,15 +128,6 @@
       "km": 61691,
       "source": "volkswagen-automobile-berlin",
       "detail_file": "cars/9136504.json"
-    },
-    {
-      "id": "9161263",
-      "model": "VW ID.5",
-      "url": "https://www.volkswagen-automobile-berlin.de/gebrauchtwagen/fahrzeugsuche/9161263",
-      "price": 25909,
-      "km": 84925,
-      "source": "volkswagen-automobile-berlin",
-      "detail_file": "cars/9161263.json"
     },
     {
       "id": "9512119",
