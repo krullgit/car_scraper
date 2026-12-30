@@ -58,7 +58,7 @@
       "required": 0,
       "istaxexempt": null
     },
-    "numimages": 20,
+    "numimages": 19,
     "images": [
       {
         "xs": "https://cdn.ars-mia.de/v0/vehicles/0000088951540320024001.jpg",
@@ -192,13 +192,6 @@
         "m": "https://cdn.ars-mia.de/v0/vehicles/0000088951540800060019.jpg",
         "l": "https://cdn.ars-mia.de/v0/vehicles/0000088951541200090019.jpg",
         "xl": "https://cdn.ars-mia.de/v0/vehicles/0000088951541600120019.jpg"
-      },
-      {
-        "xs": "https://cdn.ars-mia.de/v0/vehicles/0000088951540320024020.jpg",
-        "s": "https://cdn.ars-mia.de/v0/vehicles/0000088951540480036020.jpg",
-        "m": "https://cdn.ars-mia.de/v0/vehicles/0000088951540800060020.jpg",
-        "l": "https://cdn.ars-mia.de/v0/vehicles/0000088951541200090020.jpg",
-        "xl": "https://cdn.ars-mia.de/v0/vehicles/0000088951541600120020.jpg"
       }
     ],
     "tyrelabels": [],
@@ -208,7 +201,7 @@
     "battery_certificates": []
   },
   "first_seen": "2026-08-22T08:17:35+01:00",
-  "last_seen": "2026-12-30T23:02:03+01:00",
+  "last_seen": "2026-12-30T23:32:13+01:00",
   "price_history": [
     {
       "recorded_at": "2026-12-22T23:31:16+01:00",
