@@ -33,8 +33,8 @@
       "term": null
     },
     "leasingprivate": {
-      "monthlypayment": "448.00",
-      "term": 36
+      "monthlypayment": "0.00",
+      "term": null
     },
     "emissionco2": 0,
     "emissionsbadge": 4,
@@ -208,7 +208,7 @@
     "battery_certificates": []
   },
   "first_seen": "2026-08-22T08:17:35+01:00",
-  "last_seen": "2026-12-31T22:38:21+01:00",
+  "last_seen": "2026-12-31T23:08:30+01:00",
   "price_history": [
     {
       "recorded_at": "2026-12-17T03:25:10+01:00",
