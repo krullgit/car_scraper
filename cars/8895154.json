@@ -24,9 +24,9 @@
     "customerprice": "29950.00",
     "listprice": "53080.44",
     "listpricestrikethrough": 0,
-    "monthlypayment": "464.27",
+    "monthlypayment": "409.00",
     "financing": {
-      "term": 36
+      "term": 48
     },
     "leasingbusiness": {
       "monthlypayment": "0.00",
@@ -201,8 +201,12 @@
     "battery_certificates": []
   },
   "first_seen": "2026-08-22T08:17:35+01:00",
-  "last_seen": "2027-01-01T22:43:37+01:00",
+  "last_seen": "2027-01-01T23:13:46+01:00",
   "price_history": [
+    {
+      "recorded_at": "2027-01-01T23:13:46+01:00",
+      "price_eur": 29950
+    },
     {
       "recorded_at": "2026-12-22T23:31:16+01:00",
       "price_eur": 29950
